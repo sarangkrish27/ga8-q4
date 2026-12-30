@@ -1,0 +1,9 @@
+{
+  "assignment": {
+    "J1": "M3", "J2": "M1", "J3": "M2", "J4": "M5", "J5": "M6", "J6": "M6",
+    "J7": "M3", "J8": "M6", "J9": "M2", "J10": "M4", "J11": "M2", "J12": "M1",
+    "J13": "M4", "J14": "M6", "J15": "M3", "J16": "M1", "J17": "M4", "J18": "M5"
+  },
+  "objective": 31,
+  "model_url": "https://raw.githubusercontent.com/<your-github-username>/ga8-q4-model/main/model.py"
+}
